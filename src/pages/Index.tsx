@@ -5,6 +5,7 @@ import { CTAButton } from '@/components/CTAButton';
 import { ScanLine } from '@/components/ScanLine';
 import { GridOverlay } from '@/components/GridOverlay';
 import { Roadmap } from '@/components/Roadmap';
+import { Footer } from '@/components/Footer';
 
 const Index = () => {
   return (
@@ -120,6 +121,9 @@ const Index = () => {
       <div className="relative z-10">
         <Roadmap />
       </div>
+
+      {/* Footer */}
+      <Footer />
 
       {/* Bottom gradient fade */}
       <div 
