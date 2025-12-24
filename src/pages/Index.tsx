@@ -4,10 +4,11 @@ import { PhilosophicalQuote } from '@/components/PhilosophicalQuote';
 import { CTAButton } from '@/components/CTAButton';
 import { ScanLine } from '@/components/ScanLine';
 import { GridOverlay } from '@/components/GridOverlay';
+import { Roadmap } from '@/components/Roadmap';
 
 const Index = () => {
   return (
-    <div className="relative min-h-screen overflow-hidden bg-background">
+    <div className="relative bg-background" style={{ minHeight: '100vh' }}>
       {/* Background layers */}
       <ParticleBackground />
       <GridOverlay />
@@ -114,6 +115,11 @@ const Index = () => {
           </div>
         </div>
       </main>
+
+      {/* Roadmap Section */}
+      <div className="relative z-10">
+        <Roadmap />
+      </div>
 
       {/* Bottom gradient fade */}
       <div 
